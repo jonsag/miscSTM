@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "Test-pio",
+			"path": "Test-pio"
+		}
+	],
+	"settings": {}
+}
