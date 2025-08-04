@@ -4,9 +4,20 @@
 			"path": "."
 		},
 		{
-			"name": "Test-pio",
+			"name": "Test-pio-arduino",
 			"path": "Test-pio"
+		},
+		{
+			"name": "Test-pio-stm32cube",
+			"path": "Test-pio-stm32cube"
 		}
 	],
-	"settings": {}
+	"settings": {
+		"cSpell.words": [
+			"bluepill",
+			"GPIOC",
+			"stlink",
+			"ststm"
+		]
+	}
 }
